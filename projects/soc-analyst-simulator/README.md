@@ -1,1 +1,0 @@
-SOC Analyst Simulator Project
